@@ -1,4 +1,6 @@
 const express = require("express");
+// Ensure axios dependency is up-to-date and patched for CVE-2021-3749
+
 const _ = require("lodash");
 
 const app = express();
