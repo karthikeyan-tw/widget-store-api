@@ -1,0 +1,22 @@
+{
+  "name": "widget-store-api",
+  "version": "1.0.0",
+  "description": "A small demo Express API for a fictional widget store. Used as an agent target repo.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node test/smoke.test.js"
+  },
+  "keywords": [
+    "demo",
+    "express",
+    "api"
+  ],
+  "author": "ADI Ecosystem",
+  "license": "MIT",
+  "dependencies": {
+    "express": "4.18.2",
+    "lodash": "4.17.4",
+    "axios": "0.21.1"
+  }
+}
